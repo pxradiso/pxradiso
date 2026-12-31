@@ -18,7 +18,6 @@
 
 ### Top stories
 
-<b><a href="https://github.com/pxradiso/omacachy">omacachy</a></b> · ★ 3<br/><sub>Install Omarchy's stable packages on an existing CachyOS system, keeping CachyOS's kernel, drivers, and pacman</sub><br/><br/>
 <a href="https://github.com/pxradiso/glp">glp</a> · ★ 0<br/><sub>A Go CLI that installs Linux apps from a signed catalog.</sub><br/><br/>
 <a href="https://github.com/pxradiso/osu-nixello">osu-nixello</a> · ★ 0<br/><sub>A public project on GitHub.</sub><br/><br/>
 <a href="https://github.com/pxradiso/glp-catalog">glp-catalog</a> · ★ 0<br/><sub>Signed app catalog for glp</sub>
